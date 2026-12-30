@@ -51,7 +51,7 @@ function terkunci(){show(`<div onclick="if(++tap==5)hasil()">${mimo('happy')}</d
 function tombolMateri(){const diHosting=typeof location!='undefined'&&/(netlify\.app|github\.io|vercel\.app)$/.test(location.hostname);
 const link=(c,u,t)=>`<a class="btn ${c}" href="${u}" target="_blank" rel="noopener">${t}</a>`;
 return (diHosting?'<iframe title="Video KLIK" src="https://www.youtube.com/embed/4UW5_t1IgY8" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;border-radius:18px"></iframe>':'')+link('a1','https://drive.google.com/file/d/1zIMfOhXlhz7Hfv-kfBsUx4bEw_wTT8Se/view?usp=drivesdk','📚 Baca materi lengkap')+link('a0','https://youtu.be/4UW5_t1IgY8','🎬 Tonton video panjang')+link('a2','https://youtube.com/shorts/_ZlRM5XMJgk','📱 Tonton video pendek')}
-const SCRIPT_URL='https://script.google.com/macros/s/AKfycbwm1Pp5T2kuwqaySbOwL6P6VBBuyY6q-nJal_uNvhzbM8CIpxXePv-B7GofS6MpO0f2tg/exec';
+const SCRIPT_URL='https://script.google.com/macros/s/AKfycbzLvib-dx7NdvQrigQdvzQvLTDlBKLpmhoioEUft3qT6qO32_ecfeXzn0V3UoTcgJfQxQ/exec';
 function antre(){try{return JSON.parse(localStorage.getItem('klik-antre'))||[]}catch(e){return []}}
 function simpanAntre(a){try{localStorage.setItem('klik-antre',JSON.stringify(a))}catch(e){}}
 let mengirim=false;
